@@ -1,0 +1,47 @@
+.App {
+  text-align: center;
+  padding-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.head1 {
+  color: #333;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+.name {
+  color: palevioletred;
+}
+p {
+  color: #555;
+  font-size: 1.2rem;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  border: #007bff;
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 20px;
+  margin-left: 10px;
+}
+button:hover {
+  background-color: #4d6a89;
+}
+/* src/styles.css */
+.card-container {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.highlight-text {
+  color: #007bff;
+  font-weight: bold;
+}
+body {
+  background-color: wheat;
+}
